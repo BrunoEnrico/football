@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /zzmap_v3.php
+Sitemap: https://www.ogol.com.br/map/sitemap_index_main.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_players.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_coaches.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_directors.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_referees.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_teams.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_matches.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_editions.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_competitions.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_stadiums.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_news.xml
+Sitemap: https://www.ogol.com.br/map/sitemap_index_articles.xml
